@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+  }
+
+  .filters {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 12px;
+  }
+
+  input, select {
+    box-shadow: rgba(50, 50, 105, 0.15) 0px 2px 5px 0px, rgba(0, 0, 0, 0.05) 0px 1px 1px 0px;
+    padding: 10px 20px;
+    font-size: 14px;
+    border: 1px solid black;
+    border-radius: 5px;
+  }
+
+  table {
+box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+
+  th, td {
+    padding: 8px;
+    border: 1px solid #363535;
+    text-align: left;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+  }
+
+  th {
+    background: #a09e9e;
+  }
